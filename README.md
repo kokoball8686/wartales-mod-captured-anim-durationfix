@@ -7,7 +7,7 @@ Fixes both the missing cast animation and the endless duration of the Captured s
 > ## ✅ Still required on the new version (Wartales v1.0.49836)
 >
 > This mod was written for the **old version v1.0.48274**.
-> On **v1.0.49836** (Pirates of Belerion DLC update) we compared the targets: `skill/S_Captured_5_2` (875-char script, props, levels) and `status/Handcuffed` (props `{"value": 50}`) are **completely identical to the old version** → Shiro Games **did not fix this bug.**
+> On **v1.0.49836** (Knights of Fardensa DLC update) we compared the targets: `skill/S_Captured_5_2` (875-char script, props, levels) and `status/Handcuffed` (props `{"value": 50}`) are **completely identical to the old version** → Shiro Games **did not fix this bug.**
 > We also re-checked whether the animation trigger (`play()`/`specialAnim`) moved elsewhere: `S_Captured_5_2` still has **no `play()` / no `specialAnim`**, and no animation-related keys were added to the `skill`/`status` sheets.
 > **So this mod is still valid on the new version — use it as-is.**
 

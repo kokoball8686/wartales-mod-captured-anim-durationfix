@@ -7,7 +7,7 @@
 > ## ✅ 신버전(Wartales v1.0.49836)에서도 이 패치가 여전히 필요합니다
 >
 > 이 모드는 **구버전 v1.0.48274 기준**으로 작성되었습니다.
-> **신버전 v1.0.49836**(Pirates of Belerion DLC 업데이트) 대조 결과, 대상 `skill/S_Captured_5_2`(script 875자·props·levels)와 `status/Handcuffed`(props `{"value": 50}`)가 **구버전과 완전히 동일**했습니다 → 시로게임즈가 이 버그를 **고치지 않았습니다.**
+> **신버전 v1.0.49836**(Knights of Fardensa DLC 업데이트) 대조 결과, 대상 `skill/S_Captured_5_2`(script 875자·props·levels)와 `status/Handcuffed`(props `{"value": 50}`)가 **구버전과 완전히 동일**했습니다 → 시로게임즈가 이 버그를 **고치지 않았습니다.**
 > 애니메이션 트리거(`play()`/`specialAnim`)가 다른 곳으로 옮겨졌는지도 재확인했으나, 여전히 `S_Captured_5_2`에는 `play()`·`specialAnim`이 없고 `skill`/`status` 시트에도 애니 관련 키가 추가되지 않았습니다.
 > **따라서 신버전에서도 이 모드를 그대로 사용하면 됩니다.**
 
