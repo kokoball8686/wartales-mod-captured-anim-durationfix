@@ -15,8 +15,8 @@ Fixes both the missing cast animation and the endless duration of the Captured s
 
 1. Download the latest `captured-anim-durationfix.zip` from this repository's **Releases**.
 2. Launch **WTMM** (Wartales Mod Manager) and put the zip into WTMM's `mods` folder (drag and drop into the window also works).
-3. Check this mod in the list and press **Deploy**.
-4. To revert, turn this mod Off in WTMM or delete it (Uninstall).
+3. Check this mod in the list and press **Apply Changes**.
+4. To revert, untick the mod in WTMM and press **Apply Changes**.
 
 > Environment: **WTMM launcher** · **Wartales v1.0.48274** · mod package `captured-anim-durationfix.zip` (v2.1.0, id `legbreaker.captured-anim-2stage-durationfix`)
 
@@ -55,7 +55,7 @@ Originally these were separate mods/documents (① = `captured-anim-2stage.zip`,
 | Reason for integration | Fix ②-A touches **the same `script` field** as the existing 2-stage anim mod, colliding → merged into one mod |
 | Method | WTMM CDB patch (`JACKOB_CDB_PATCH_V1`, `Set` op), `expected` based on baseline (vanilla) |
 | Result | Animation 2-stage **succeeds in-game** (2026-11-21) / duration fix **in-game verification pending** |
-| Rollback | Turn the mod Off/Uninstall in WTMM → restore vanilla |
+| Rollback | Untick the mod in WTMM and press **Apply Changes** → restore vanilla |
 
 The two key lines:
 > **Animation**: The animation didn't appear not because the data lacked an animation, but because **the script didn't call `play()`**. You need **both** `specialAnim` (what) and `play()` (playback).
@@ -247,14 +247,14 @@ function onSkill() {
 
 ## 6. Install · Rollback
 
-> ⚠️ **Before installing**: **turn Off or Uninstall** the existing **`족쇄 채우기 2단 애니메이션`(legbreaker.captured-anim-2stage)** mod.
+> ⚠️ **Before installing**: **untick and press Apply Changes** for the existing **`족쇄 채우기 2단 애니메이션`(legbreaker.captured-anim-2stage)** mod.
 > Both mods touch the same skill script, so keeping them enabled together makes WTMM halt on conflict.
 
 1. Remove the existing 2-stage anim mod in WTMM.
 2. Install `captured-anim-durationfix.zip` (drag-and-drop).
 3. Launch the game → use the Captured skill → confirm the animation plays in 2 stages + **whether Handcuffed clears at round end**.
 
-**Rollback**: Turning this mod off or Uninstalling it in WTMM restores vanilla. (Backup from the old mod manual era: `res.pak.bak_capPlay` — now superseded by the WTMM toggle.)
+**Rollback**: Unticking the mod in WTMM and pressing **Apply Changes** restores vanilla. (Backup from the old mod manual era: `res.pak.bak_capPlay` — now superseded by the WTMM toggle.)
 
 ---
 

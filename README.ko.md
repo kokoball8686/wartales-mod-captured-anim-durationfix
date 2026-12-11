@@ -15,8 +15,8 @@
 
 1. 이 저장소의 **Releases** 에서 최신 `captured-anim-durationfix.zip` 을 내려받는다.
 2. **WTMM**(Wartales Mod Manager)을 실행하고, WTMM 폴더의 `mods` 에 zip 을 넣는다(창에 드래그 앤 드롭도 가능).
-3. 목록에서 이 모드를 체크하고 **Deploy** 를 누른다.
-4. 되돌리려면 WTMM에서 이 모드를 Off 하거나 삭제(Uninstall)한다.
+3. 목록에서 이 모드를 체크하고 **변경 적용** 을 누른다.
+4. 되돌리려면 WTMM에서 이 모드를 체크 해제한 뒤 **변경 적용** 을 누른다.
 
 > 환경: **WTMM 런처** · **Wartales v1.0.48274** · 모드 패키지 `captured-anim-durationfix.zip` (v2.1.0, id `legbreaker.captured-anim-2stage-durationfix`)
 
@@ -55,7 +55,7 @@
 | 통합 이유 | 수정 ②-A가 기존 2단애니 모드와 **같은 `script` 필드**를 건드려 충돌 → 한 모드로 합침 |
 | 방법 | WTMM CDB 패치(`JACKOB_CDB_PATCH_V1`, `Set` op), baseline(vanilla) 기준 `expected` |
 | 결과 | 애니 2단 **인게임 성공**(2026-11-21) / 지속시간 수정 **인게임 검증 대기** |
-| 롤백 | WTMM에서 모드 Off/Uninstall → vanilla 복원 |
+| 롤백 | WTMM에서 모드 체크 해제 후 **변경 적용** → vanilla 복원 |
 
 핵심 두 줄:
 > **애니**: 애니가 안 나온 건 데이터에 애니가 없어서가 아니라 **스크립트가 `play()`를 호출하지 않아서**였다. `specialAnim`(무엇을) + `play()`(재생) **둘 다** 필요하다.
@@ -247,14 +247,14 @@ function onSkill() {
 
 ## 6. 설치 · 롤백
 
-> ⚠️ **설치 전**: 기존 **`족쇄 채우기 2단 애니메이션`(legbreaker.captured-anim-2stage)** 모드를 **끄거나 Uninstall** 한다.
+> ⚠️ **설치 전**: 기존 **`족쇄 채우기 2단 애니메이션`(legbreaker.captured-anim-2stage)** 모드를 **체크 해제한 뒤 변경 적용** 한다.
 > 두 모드가 같은 스킬 스크립트를 건드려 함께 켜두면 WTMM이 충돌로 중단한다.
 
 1. WTMM에서 기존 2단애니 모드 제거.
 2. `captured-anim-durationfix.zip` 설치(드래그앤드롭).
 3. 게임 실행 → 족쇄 채우기 사용 → 애니 2단 재생 + **Handcuffed가 라운드 종료 시 풀리는지** 확인.
 
-**롤백**: WTMM에서 이 모드를 끄거나 Uninstall 하면 vanilla로 복원된다. (구 모드 설명서 시절 백업: `res.pak.bak_capPlay` — 지금은 WTMM 토글로 대체)
+**롤백**: WTMM에서 이 모드를 체크 해제한 뒤 **변경 적용** 하면 vanilla로 복원된다. (구 모드 설명서 시절 백업: `res.pak.bak_capPlay` — 지금은 WTMM 토글로 대체)
 
 ---
 
